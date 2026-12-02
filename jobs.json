@@ -1,0 +1,189 @@
+{
+  "total_count": 2,
+  "jobs": [
+    {
+      "id": 143171568626,
+      "run_id": 46720632523,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v1",
+      "run_url": "https://api.github.com/repos/Chetabahana/feed/actions/runs/46720632523",
+      "run_attempt": 4,
+      "node_id": "CR_kwDOOafS688AAAAhVbDD8g",
+      "head_sha": "eef9997b80c6c371f34d3f151d9ba08f69125415",
+      "url": "https://api.github.com/repos/Chetabahana/feed/actions/jobs/143171568626",
+      "html_url": "https://github.com/Chetabahana/feed/actions/runs/46720632523/job/143171568626",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-02T02:37:16Z",
+      "started_at": "2026-12-02T02:38:10Z",
+      "completed_at": null,
+      "name": "lexering (macos-latest, 2)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T02:38:11Z",
+          "completed_at": "2026-12-02T02:38:47Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 2,
+          "started_at": "2026-12-02T02:38:47Z",
+          "completed_at": null
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "pending",
+          "conclusion": null,
+          "number": 3,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "pending",
+          "conclusion": null,
+          "number": 4,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "pending",
+          "conclusion": null,
+          "number": 5,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "pending",
+          "conclusion": null,
+          "number": 12,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Chetabahana/feed/check-runs/143171568626",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000018365,
+      "runner_name": "GitHub Actions 1000018365",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 143171570507,
+      "run_id": 46720632523,
+      "workflow_name": "COmpendium of RElations: MEC30",
+      "head_branch": "v1",
+      "run_url": "https://api.github.com/repos/Chetabahana/feed/actions/runs/46720632523",
+      "run_attempt": 4,
+      "node_id": "CR_kwDOOafS688AAAAhVbDLSw",
+      "head_sha": "eef9997b80c6c371f34d3f151d9ba08f69125415",
+      "url": "https://api.github.com/repos/Chetabahana/feed/actions/jobs/143171570507",
+      "html_url": "https://github.com/Chetabahana/feed/actions/runs/46720632523/job/143171570507",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T02:37:17Z",
+      "started_at": "2026-12-02T00:02:59Z",
+      "completed_at": "2026-12-02T00:04:16Z",
+      "name": "lexering (ubuntu-latest, 1)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T00:03:00Z",
+          "completed_at": "2026-12-02T00:03:27Z"
+        },
+        {
+          "name": "📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T00:03:27Z",
+          "completed_at": "2026-12-02T00:03:30Z"
+        },
+        {
+          "name": "⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T00:03:30Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "🪂 Feed Mapping",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "🏃‍♂️ Lexering Runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "📋 Generate Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "Post ⚙️ Build Maps",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "Post 📥 Checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T00:04:13Z",
+          "completed_at": "2026-12-02T00:04:13Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/Chetabahana/feed/check-runs/143171570507",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000018361,
+      "runner_name": "GitHub Actions 1000018361",
+      "runner_group_id": null,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
